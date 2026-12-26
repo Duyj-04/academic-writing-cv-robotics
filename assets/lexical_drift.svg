@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="364" viewBox="0 0 940 364" role="img">
+<title>Word frequencies in two publication periods</title>
+<desc>The four terms rose in all three domains. The unit is occurrences per million alphabetic tokens.</desc>
+<rect x="1.00" y="1" width="938.00" height="362" rx="16" fill="#f4f8f9"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="30" y="40" font-size="24" fill="#142f3b" font-weight="700" text-anchor="start">Word frequency</text>
+<text x="30" y="66" font-size="17" fill="#465d6b" font-weight="500" text-anchor="start">Occurrences per million alphabetic tokens</text>
+<rect x="528.00" y="26" width="16.00" height="16" rx="3" fill="#325eb0"/>
+<text x="552" y="42" font-size="19" fill="#142f3b" font-weight="500" text-anchor="start">2019–2022</text>
+<rect x="719.00" y="26" width="16.00" height="16" rx="3" fill="#08766a"/>
+<text x="743" y="42" font-size="19" fill="#142f3b" font-weight="500" text-anchor="start">2023–2026</text>
+<text x="30" y="120" font-size="21" fill="#142f3b" font-weight="600" text-anchor="start">underscore</text>
+<rect x="201.00" y="97" width="7.44" height="12" rx="2" fill="#325eb0"/>
+<rect x="201.00" y="114" width="473.61" height="12" rx="2" fill="#08766a"/>
+<text x="220" y="108" font-size="16" fill="#325eb0" font-weight="500" text-anchor="start">1.01</text>
+<text x="687" y="126" font-size="16" fill="#08766a" font-weight="500" text-anchor="start">64.00</text>
+<text x="901" y="121" font-size="23" fill="#142f3b" font-weight="700" text-anchor="end">63.63×</text>
+<text x="30" y="178" font-size="21" fill="#142f3b" font-weight="600" text-anchor="start">intricate</text>
+<rect x="201.00" y="155" width="14.89" height="12" rx="2" fill="#325eb0"/>
+<rect x="201.00" y="172" width="384.93" height="12" rx="2" fill="#08766a"/>
+<text x="228" y="166" font-size="16" fill="#325eb0" font-weight="500" text-anchor="start">2.01</text>
+<text x="598" y="184" font-size="16" fill="#08766a" font-weight="500" text-anchor="start">52.02</text>
+<text x="901" y="179" font-size="23" fill="#142f3b" font-weight="700" text-anchor="end">25.86×</text>
+<text x="30" y="236" font-size="21" fill="#142f3b" font-weight="600" text-anchor="start">pivotal</text>
+<rect x="201.00" y="213" width="19.85" height="12" rx="2" fill="#325eb0"/>
+<rect x="201.00" y="230" width="191.46" height="12" rx="2" fill="#08766a"/>
+<text x="233" y="224" font-size="16" fill="#325eb0" font-weight="500" text-anchor="start">2.68</text>
+<text x="404" y="242" font-size="16" fill="#08766a" font-weight="500" text-anchor="start">25.87</text>
+<text x="901" y="237" font-size="23" fill="#142f3b" font-weight="700" text-anchor="end">9.65×</text>
+<text x="30" y="294" font-size="21" fill="#142f3b" font-weight="600" text-anchor="start">delve</text>
+<rect x="201.00" y="271" width="27.29" height="12" rx="2" fill="#325eb0"/>
+<rect x="201.00" y="288" width="175.34" height="12" rx="2" fill="#08766a"/>
+<text x="240" y="282" font-size="16" fill="#325eb0" font-weight="500" text-anchor="start">3.69</text>
+<text x="388" y="300" font-size="16" fill="#08766a" font-weight="500" text-anchor="start">23.69</text>
+<text x="901" y="295" font-size="23" fill="#142f3b" font-weight="700" text-anchor="end">6.42×</text>
+<text x="30" y="340" font-size="17" fill="#465d6b" font-weight="500" text-anchor="start">Ratios use unrounded rates. A low starting frequency can produce a large ratio.</text>
+</g>
+</svg>

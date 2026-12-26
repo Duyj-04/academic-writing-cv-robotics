@@ -1,0 +1,2709 @@
+{
+ "entries": [
+  {
+   "term": "enhance",
+   "rank": 1,
+   "tier": 2,
+   "kind": "VERB",
+   "forms": [
+    "enhance",
+    "enhanced",
+    "enhances",
+    "enhancing"
+   ],
+   "early_df_pct": 27.787307032590054,
+   "late_df_pct": 63.24324324324324,
+   "early_ppm": 152.89125408380588,
+   "late_ppm": 602.1564882429694,
+   "log_odds": 1.3706052476793547,
+   "z": 26.658921966897974,
+   "doc_bh_q": 1.0777710732146232e-31
+  },
+  {
+   "term": "diverse",
+   "rank": 2,
+   "tier": 4,
+   "kind": "ADJ",
+   "forms": [
+    "diverse"
+   ],
+   "early_df_pct": 36.02058319039451,
+   "late_df_pct": 65.67567567567568,
+   "early_ppm": 241.0719554523167,
+   "late_ppm": 566.206847153837,
+   "log_odds": 0.8538696177427827,
+   "z": 19.74081260433099,
+   "doc_bh_q": 4.869546415970323e-16
+  },
+  {
+   "term": "utilize",
+   "rank": 3,
+   "tier": 3,
+   "kind": "VERB",
+   "forms": [
+    "utilize",
+    "utilized",
+    "utilizes",
+    "utilizing"
+   ],
+   "early_df_pct": 54.03087478559176,
+   "late_df_pct": 74.72972972972973,
+   "early_ppm": 372.1695000724222,
+   "late_ppm": 744.8656695361924,
+   "log_odds": 0.6939809927152583,
+   "z": 19.50442697201788,
+   "doc_bh_q": 1.3640215876089481e-17
+  },
+  {
+   "term": "leverage",
+   "rank": 4,
+   "tier": 3,
+   "kind": "VERB",
+   "forms": [
+    "leverage",
+    "leveraged",
+    "leverages",
+    "leveraging"
+   ],
+   "early_df_pct": 52.83018867924528,
+   "late_df_pct": 79.45945945945945,
+   "early_ppm": 299.07675140955007,
+   "late_ppm": 608.1480950911582,
+   "log_odds": 0.7097741303186282,
+   "z": 17.92324580049557,
+   "doc_bh_q": 4.2152927356951197e-23
+  },
+  {
+   "term": "enable",
+   "rank": 5,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "enable",
+    "enabled",
+    "enables",
+    "enabling"
+   ],
+   "early_df_pct": 69.9828473413379,
+   "late_df_pct": 86.89189189189189,
+   "early_ppm": 505.6140595578492,
+   "late_ppm": 865.2424980316209,
+   "log_odds": 0.5374136381758978,
+   "z": 17.18887258635002,
+   "doc_bh_q": 9.111229172730361e-22
+  },
+  {
+   "term": "comprehensive",
+   "rank": 6,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "comprehensive"
+   ],
+   "early_df_pct": 21.955403087478558,
+   "late_df_pct": 48.37837837837838,
+   "early_ppm": 80.46908109673993,
+   "late_ppm": 269.89465393432056,
+   "log_odds": 1.2098269231590653,
+   "z": 16.82206528727888,
+   "doc_bh_q": 6.687386785293564e-23
+  },
+  {
+   "term": "additionally",
+   "rank": 7,
+   "tier": 3,
+   "kind": "link",
+   "forms": [
+    "additionally"
+   ],
+   "early_df_pct": 33.27615780445969,
+   "late_df_pct": 62.70270270270271,
+   "early_ppm": 140.1503162434887,
+   "late_ppm": 347.7855429607743,
+   "log_odds": 0.9087311763140269,
+   "z": 16.13037777182087,
+   "doc_bh_q": 4.6638739776015605e-28
+  },
+  {
+   "term": "employ",
+   "rank": 8,
+   "tier": 3,
+   "kind": "VERB",
+   "forms": [
+    "employ",
+    "employed",
+    "employing",
+    "employs"
+   ],
+   "early_df_pct": 51.6295025728988,
+   "late_df_pct": 73.1081081081081,
+   "early_ppm": 375.1870906135499,
+   "late_ppm": 652.5404549209203,
+   "log_odds": 0.5535371208765056,
+   "z": 15.290709640134637,
+   "doc_bh_q": 1.870400764973873e-15
+  },
+  {
+   "term": "exhibit",
+   "rank": 9,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "exhibit",
+    "exhibited",
+    "exhibiting",
+    "exhibits"
+   ],
+   "early_df_pct": 25.900514579759864,
+   "late_df_pct": 54.59459459459459,
+   "early_ppm": 108.63325948059891,
+   "late_ppm": 285.41836258644594,
+   "log_odds": 0.9657785114452029,
+   "z": 15.197399269313522,
+   "doc_bh_q": 5.34148001246403e-23
+  },
+  {
+   "term": "demonstrate",
+   "rank": 10,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "demonstrate",
+    "demonstrated",
+    "demonstrates",
+    "demonstrating"
+   ],
+   "early_df_pct": 88.8507718696398,
+   "late_df_pct": 94.72972972972973,
+   "early_ppm": 777.5324960972496,
+   "late_ppm": 1148.7544402572796,
+   "log_odds": 0.3905518184307457,
+   "z": 15.110205471052696,
+   "doc_bh_q": 6.7571938339631286e-21
+  },
+  {
+   "term": "assess",
+   "rank": 11,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "assess",
+    "assessed",
+    "assesses",
+    "assessing"
+   ],
+   "early_df_pct": 16.295025728987994,
+   "late_df_pct": 43.108108108108105,
+   "early_ppm": 62.69882568787653,
+   "late_ppm": 206.98278202833868,
+   "log_odds": 1.1939262633547152,
+   "z": 14.63089139282771,
+   "doc_bh_q": 1.973094454650529e-17
+  },
+  {
+   "term": "conduct",
+   "rank": 12,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "conduct",
+    "conducted",
+    "conducting",
+    "conducts"
+   ],
+   "early_df_pct": 57.63293310463122,
+   "late_df_pct": 72.83783783783784,
+   "early_ppm": 315.84114330470425,
+   "late_ppm": 547.6873350776171,
+   "log_odds": 0.5505096105547844,
+   "z": 13.945998480754639,
+   "doc_bh_q": 2.4234677545966222e-15
+  },
+  {
+   "term": "ensure",
+   "rank": 13,
+   "tier": 2,
+   "kind": "VERB",
+   "forms": [
+    "ensure",
+    "ensured",
+    "ensures",
+    "ensuring"
+   ],
+   "early_df_pct": 45.96912521440824,
+   "late_df_pct": 70.0,
+   "early_ppm": 233.69562301844888,
+   "late_ppm": 426.49346928470834,
+   "log_odds": 0.6015625481235789,
+   "z": 13.214131413292057,
+   "doc_bh_q": 2.9742686514224228e-18
+  },
+  {
+   "term": "highlight",
+   "rank": 14,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "highlight",
+    "highlighted",
+    "highlighting",
+    "highlights"
+   ],
+   "early_df_pct": 30.18867924528302,
+   "late_df_pct": 51.486486486486484,
+   "early_ppm": 102.26279056044032,
+   "late_ppm": 238.84723663006974,
+   "log_odds": 0.8480979206492805,
+   "z": 12.761219248175303,
+   "doc_bh_q": 1.3640215876089481e-17
+  },
+  {
+   "term": "incorporate",
+   "rank": 15,
+   "tier": 3,
+   "kind": "VERB",
+   "forms": [
+    "incorporate",
+    "incorporated",
+    "incorporates",
+    "incorporating"
+   ],
+   "early_df_pct": 50.60034305317325,
+   "late_df_pct": 67.97297297297298,
+   "early_ppm": 252.47174194102152,
+   "late_ppm": 436.025571088645,
+   "log_odds": 0.54639924264582,
+   "z": 12.367580396644536,
+   "doc_bh_q": 4.075270383789926e-13
+  },
+  {
+   "term": "facilitate",
+   "rank": 16,
+   "tier": 3,
+   "kind": "VERB",
+   "forms": [
+    "facilitate",
+    "facilitated",
+    "facilitates",
+    "facilitating"
+   ],
+   "early_df_pct": 28.30188679245283,
+   "late_df_pct": 50.94594594594595,
+   "early_ppm": 106.28624461527733,
+   "late_ppm": 237.21316203510918,
+   "log_odds": 0.8026588820646978,
+   "z": 12.239482524434735,
+   "doc_bh_q": 4.1295261829996773e-16
+  },
+  {
+   "term": "maintain",
+   "rank": 17,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "maintain",
+    "maintained",
+    "maintaining",
+    "maintains"
+   ],
+   "early_df_pct": 42.881646655231556,
+   "late_df_pct": 59.189189189189186,
+   "early_ppm": 173.00852435799084,
+   "late_ppm": 323.54676980219256,
+   "log_odds": 0.6259355633509216,
+   "z": 11.874551404389043,
+   "doc_bh_q": 1.2300250335895464e-12
+  },
+  {
+   "term": "showcase",
+   "rank": 18,
+   "tier": 1,
+   "kind": "VERB",
+   "forms": [
+    "showcase",
+    "showcased",
+    "showcases",
+    "showcasing"
+   ],
+   "early_df_pct": 9.090909090909092,
+   "late_df_pct": 28.91891891891892,
+   "early_ppm": 23.13486081531273,
+   "late_ppm": 105.94250290661019,
+   "log_odds": 1.5208806469960017,
+   "z": 11.648006549352003,
+   "doc_bh_q": 2.2021994788059905e-17
+  },
+  {
+   "term": "notably",
+   "rank": 19,
+   "tier": 1,
+   "kind": "link",
+   "forms": [
+    "notably"
+   ],
+   "early_df_pct": 14.065180102915953,
+   "late_df_pct": 37.972972972972975,
+   "early_ppm": 45.26385811691621,
+   "late_ppm": 139.16868633747507,
+   "log_odds": 1.1228053971022742,
+   "z": 11.606406046537186,
+   "doc_bh_q": 3.2043207556894575e-16
+  },
+  {
+   "term": "involve",
+   "rank": 20,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "involve",
+    "involved",
+    "involves",
+    "involving"
+   ],
+   "early_df_pct": 43.739279588336196,
+   "late_df_pct": 63.64864864864865,
+   "early_ppm": 185.41417436040493,
+   "late_ppm": 335.25763773274326,
+   "log_odds": 0.5922529630377156,
+   "z": 11.571474793977224,
+   "doc_bh_q": 1.5756156044492407e-13
+  },
+  {
+   "term": "integrate",
+   "rank": 21,
+   "tier": 3,
+   "kind": "VERB",
+   "forms": [
+    "integrate",
+    "integrated",
+    "integrates",
+    "integrating"
+   ],
+   "early_df_pct": 40.99485420240137,
+   "late_df_pct": 60.40540540540541,
+   "early_ppm": 215.92536760958546,
+   "late_ppm": 372.84135341683634,
+   "log_odds": 0.546191271781443,
+   "z": 11.432790570689646,
+   "doc_bh_q": 6.657053123089736e-11
+  },
+  {
+   "term": "effectively",
+   "rank": 22,
+   "tier": 2,
+   "kind": "ADV",
+   "forms": [
+    "effectively"
+   ],
+   "early_df_pct": 49.914236706689536,
+   "late_df_pct": 65.4054054054054,
+   "early_ppm": 212.57248923055465,
+   "late_ppm": 368.21147539778144,
+   "log_odds": 0.5493429646750574,
+   "z": 11.414892152056195,
+   "doc_bh_q": 1.88729166104375e-13
+  },
+  {
+   "term": "encompass",
+   "rank": 23,
+   "tier": 1,
+   "kind": "VERB",
+   "forms": [
+    "encompass",
+    "encompassed",
+    "encompasses",
+    "encompassing"
+   ],
+   "early_df_pct": 3.9451114922813035,
+   "late_df_pct": 24.45945945945946,
+   "early_ppm": 11.399786488704823,
+   "late_ppm": 88.2400281278707,
+   "log_odds": 2.0451887783170264,
+   "z": 11.353203394470883,
+   "doc_bh_q": 3.138307756483214e-21
+  },
+  {
+   "term": "primarily",
+   "rank": 24,
+   "tier": 3,
+   "kind": "ADV",
+   "forms": [
+    "primarily"
+   ],
+   "early_df_pct": 15.780445969125214,
+   "late_df_pct": 40.4054054054054,
+   "early_ppm": 46.26972163062546,
+   "late_ppm": 136.44522867920747,
+   "log_odds": 1.081084218879596,
+   "z": 11.248510464593013,
+   "doc_bh_q": 3.1116793994563784e-22
+  },
+  {
+   "term": "distinct",
+   "rank": 25,
+   "tier": 4,
+   "kind": "ADJ",
+   "forms": [
+    "distinct"
+   ],
+   "early_df_pct": 18.867924528301888,
+   "late_df_pct": 37.83783783783784,
+   "early_ppm": 63.70468920158578,
+   "late_ppm": 162.04573066692302,
+   "log_odds": 0.9333589380813692,
+   "z": 11.203708298758928,
+   "doc_bh_q": 2.463722950046222e-11
+  },
+  {
+   "term": "significant",
+   "rank": 26,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "significant"
+   ],
+   "early_df_pct": 70.84048027444254,
+   "late_df_pct": 81.62162162162161,
+   "early_ppm": 345.3464730401755,
+   "late_ppm": 531.0742433621847,
+   "log_odds": 0.43039722570378114,
+   "z": 11.175739312588163,
+   "doc_bh_q": 3.444147762470497e-16
+  },
+  {
+   "term": "novel",
+   "rank": 27,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "novel"
+   ],
+   "early_df_pct": 59.51972555746141,
+   "late_df_pct": 69.45945945945947,
+   "early_ppm": 397.3160879151534,
+   "late_ppm": 592.0796949073792,
+   "log_odds": 0.3989730613899525,
+   "z": 11.051091303114308,
+   "doc_bh_q": 0.0005205085904647542
+  },
+  {
+   "term": "superior",
+   "rank": 28,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "superior"
+   ],
+   "early_df_pct": 28.30188679245283,
+   "late_df_pct": 45.0,
+   "early_ppm": 91.86886758544475,
+   "late_ppm": 194.7272225661344,
+   "log_odds": 0.7510686729418286,
+   "z": 10.57322530226764,
+   "doc_bh_q": 4.00319736492681e-12
+  },
+  {
+   "term": "introduce",
+   "rank": 29,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "introduce",
+    "introduced",
+    "introduces",
+    "introducing"
+   ],
+   "early_df_pct": 88.8507718696398,
+   "late_df_pct": 94.45945945945947,
+   "early_ppm": 870.0719393585005,
+   "late_ppm": 1124.2433213328711,
+   "log_odds": 0.25646230742652687,
+   "z": 10.238891280117722,
+   "doc_bh_q": 5.376009847565141e-08
+  },
+  {
+   "term": "detailed",
+   "rank": 30,
+   "tier": 4,
+   "kind": "ADJ",
+   "forms": [
+    "detailed"
+   ],
+   "early_df_pct": 45.79759862778731,
+   "late_df_pct": 56.89189189189189,
+   "early_ppm": 163.95575273460761,
+   "late_ppm": 285.9630541180995,
+   "log_odds": 0.5561982589126195,
+   "z": 10.16119227767794,
+   "doc_bh_q": 6.444373860993648e-10
+  },
+  {
+   "term": "surpass",
+   "rank": 31,
+   "tier": 2,
+   "kind": "VERB",
+   "forms": [
+    "surpass",
+    "surpassed",
+    "surpasses",
+    "surpassing"
+   ],
+   "early_df_pct": 18.524871355060036,
+   "late_df_pct": 36.891891891891895,
+   "early_ppm": 61.69296217416728,
+   "late_ppm": 146.24967624897087,
+   "log_odds": 0.8629056682788825,
+   "z": 10.104113220747491,
+   "doc_bh_q": 1.0334449088604638e-11
+  },
+  {
+   "term": "serve",
+   "rank": 32,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "serve",
+    "served",
+    "serves",
+    "serving"
+   ],
+   "early_df_pct": 33.79073756432247,
+   "late_df_pct": 53.918918918918926,
+   "early_ppm": 106.95682029108349,
+   "late_ppm": 209.43389392077952,
+   "log_odds": 0.6718483681076268,
+   "z": 10.090380693983889,
+   "doc_bh_q": 1.0879766009337573e-14
+  },
+  {
+   "term": "include",
+   "rank": 33,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "include",
+    "included",
+    "includes",
+    "including"
+   ],
+   "early_df_pct": 94.8542024013722,
+   "late_df_pct": 97.02702702702702,
+   "early_ppm": 1011.8986947915046,
+   "late_ppm": 1276.212258664204,
+   "log_odds": 0.23225899968021935,
+   "z": 9.952836064639882,
+   "doc_bh_q": 3.804204320546049e-08
+  },
+  {
+   "term": "address",
+   "rank": 34,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "address",
+    "addressed",
+    "addresses",
+    "addressing"
+   ],
+   "early_df_pct": 65.52315608919382,
+   "late_df_pct": 80.13513513513514,
+   "early_ppm": 348.6993514192064,
+   "late_ppm": 511.7376939884847,
+   "log_odds": 0.3836397588453391,
+   "z": 9.92804276378164,
+   "doc_bh_q": 3.188955464720065e-11
+  },
+  {
+   "term": "lack",
+   "rank": 35,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "lack",
+    "lacked",
+    "lacking",
+    "lacks"
+   ],
+   "early_df_pct": 25.38593481989708,
+   "late_df_pct": 42.7027027027027,
+   "early_ppm": 69.73987028384127,
+   "late_ppm": 154.69239498960047,
+   "log_odds": 0.7964588374513397,
+   "z": 9.829680644597751,
+   "doc_bh_q": 2.929513305839686e-13
+  },
+  {
+   "term": "particularly",
+   "rank": 36,
+   "tier": 4,
+   "kind": "ADV",
+   "forms": [
+    "particularly"
+   ],
+   "early_df_pct": 33.61921097770154,
+   "late_df_pct": 49.18918918918919,
+   "early_ppm": 102.9333662362465,
+   "late_ppm": 197.45068022440202,
+   "log_odds": 0.6512731158802847,
+   "z": 9.566485040037238,
+   "doc_bh_q": 1.2687885856704904e-11
+  },
+  {
+   "term": "specifically",
+   "rank": 37,
+   "tier": 3,
+   "kind": "link",
+   "forms": [
+    "specifically"
+   ],
+   "early_df_pct": 59.86277873070326,
+   "late_df_pct": 72.83783783783784,
+   "early_ppm": 339.9818676337262,
+   "late_ppm": 493.7628734439184,
+   "log_odds": 0.3731952082571004,
+   "z": 9.518480612085328,
+   "doc_bh_q": 2.469461243728737e-08
+  },
+  {
+   "term": "broad",
+   "rank": 38,
+   "tier": 4,
+   "kind": "ADJ",
+   "forms": [
+    "broad"
+   ],
+   "early_df_pct": 18.010291595197256,
+   "late_df_pct": 35.270270270270274,
+   "early_ppm": 52.97547838868712,
+   "late_ppm": 126.36843534361729,
+   "log_odds": 0.8691185852503942,
+   "z": 9.437965292952608,
+   "doc_bh_q": 2.4575057686108974e-12
+  },
+  {
+   "term": "crucial",
+   "rank": 39,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "crucial"
+   ],
+   "early_df_pct": 34.133790737564325,
+   "late_df_pct": 50.94594594594595,
+   "early_ppm": 109.97441083221123,
+   "late_ppm": 203.44228707259077,
+   "log_odds": 0.6150147351578479,
+   "z": 9.286823221631982,
+   "doc_bh_q": 6.885535218250816e-11
+  },
+  {
+   "term": "aim",
+   "rank": 40,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "aim",
+    "aimed",
+    "aiming",
+    "aims"
+   ],
+   "early_df_pct": 59.00514579759862,
+   "late_df_pct": 74.86486486486487,
+   "early_ppm": 255.1540446442462,
+   "late_ppm": 386.4586417081744,
+   "log_odds": 0.4151520216534186,
+   "z": 9.241464237989089,
+   "doc_bh_q": 7.877125334287019e-09
+  },
+  {
+   "term": "extensive",
+   "rank": 41,
+   "tier": 4,
+   "kind": "ADJ",
+   "forms": [
+    "extensive"
+   ],
+   "early_df_pct": 43.05317324185249,
+   "late_df_pct": 59.05405405405405,
+   "early_ppm": 163.95575273460761,
+   "late_ppm": 270.71169123180084,
+   "log_odds": 0.5013959193708608,
+   "z": 9.07904643634838,
+   "doc_bh_q": 1.418121225087594e-10
+  },
+  {
+   "term": "offer",
+   "rank": 42,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "offer",
+    "offered",
+    "offering",
+    "offers"
+   ],
+   "early_df_pct": 29.50257289879931,
+   "late_df_pct": 48.24324324324324,
+   "early_ppm": 113.32728921124206,
+   "late_ppm": 203.71463283841754,
+   "log_odds": 0.5863287644756845,
+   "z": 8.947926715138452,
+   "doc_bh_q": 9.249452887128694e-10
+  },
+  {
+   "term": "notable",
+   "rank": 43,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "notable"
+   ],
+   "early_df_pct": 10.291595197255575,
+   "late_df_pct": 25.405405405405407,
+   "early_ppm": 25.817163518537395,
+   "late_ppm": 80.88669245054814,
+   "log_odds": 1.1415866138052913,
+   "z": 8.929581593593895,
+   "doc_bh_q": 2.3798141602180257e-14
+  },
+  {
+   "term": "indicate",
+   "rank": 44,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "indicate",
+    "indicated",
+    "indicates",
+    "indicating"
+   ],
+   "early_df_pct": 66.7238421955403,
+   "late_df_pct": 75.27027027027027,
+   "early_ppm": 343.334746012757,
+   "late_ppm": 486.1371920007691,
+   "log_odds": 0.347814981717514,
+   "z": 8.873952641384259,
+   "doc_bh_q": 4.667899666889817e-08
+  },
+  {
+   "term": "advanced",
+   "rank": 45,
+   "tier": 4,
+   "kind": "ADJ",
+   "forms": [
+    "advanced"
+   ],
+   "early_df_pct": 14.57975986277873,
+   "late_df_pct": 26.891891891891888,
+   "early_ppm": 43.5874189274008,
+   "late_ppm": 106.75954020409047,
+   "log_odds": 0.8955330121315033,
+   "z": 8.85055184122377,
+   "doc_bh_q": 5.504479642147894e-06
+  },
+  {
+   "term": "lead",
+   "rank": 46,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "lead",
+    "leading",
+    "leads",
+    "led"
+   ],
+   "early_df_pct": 79.7598627787307,
+   "late_df_pct": 88.24324324324324,
+   "early_ppm": 513.3256798296202,
+   "late_ppm": 683.8602179909979,
+   "log_odds": 0.2869217324526385,
+   "z": 8.850130087935145,
+   "doc_bh_q": 2.5786662254544977e-07
+  },
+  {
+   "term": "understand",
+   "rank": 47,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "understand",
+    "understanding",
+    "understands",
+    "understood"
+   ],
+   "early_df_pct": 37.04974271012007,
+   "late_df_pct": 47.97297297297297,
+   "early_ppm": 156.91470813864285,
+   "late_ppm": 256.00501987715575,
+   "log_odds": 0.4894296335164068,
+   "z": 8.652818397378567,
+   "doc_bh_q": 3.3799495216637155e-07
+  },
+  {
+   "term": "reveal",
+   "rank": 48,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "reveal",
+    "revealed",
+    "revealing",
+    "reveals"
+   ],
+   "early_df_pct": 18.867924528301888,
+   "late_df_pct": 35.13513513513514,
+   "early_ppm": 65.38112839110119,
+   "late_ppm": 135.35584561590042,
+   "log_odds": 0.72748225848812,
+   "z": 8.61114450735465,
+   "doc_bh_q": 1.7441441225831622e-08
+  },
+  {
+   "term": "remarkable",
+   "rank": 49,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "remarkable"
+   ],
+   "early_df_pct": 13.893653516295027,
+   "late_df_pct": 31.891891891891895,
+   "early_ppm": 38.22281352095147,
+   "late_ppm": 96.13805533684678,
+   "log_odds": 0.922056429042696,
+   "z": 8.561512736593713,
+   "doc_bh_q": 6.050554714188041e-13
+  },
+  {
+   "term": "support",
+   "rank": 50,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "support",
+    "supported",
+    "supporting",
+    "supports"
+   ],
+   "early_df_pct": 34.99142367066895,
+   "late_df_pct": 47.02702702702703,
+   "early_ppm": 146.85607300155039,
+   "late_ppm": 241.02600275668385,
+   "log_odds": 0.49537961475898307,
+   "z": 8.481037793087703,
+   "doc_bh_q": 4.386938987856166e-06
+  },
+  {
+   "term": "bridge",
+   "rank": 51,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "bridge",
+    "bridged",
+    "bridges",
+    "bridging"
+   ],
+   "early_df_pct": 10.977701543739279,
+   "late_df_pct": 22.972972972972975,
+   "early_ppm": 26.48773919434356,
+   "late_ppm": 77.07385172897348,
+   "log_odds": 1.0676987626081669,
+   "z": 8.393195789361716,
+   "doc_bh_q": 3.4323579101011513e-09
+  },
+  {
+   "term": "consequently",
+   "rank": 52,
+   "tier": 3,
+   "kind": "link",
+   "forms": [
+    "consequently"
+   ],
+   "early_df_pct": 17.667238421955403,
+   "late_df_pct": 32.2972972972973,
+   "early_ppm": 52.97547838868712,
+   "late_ppm": 115.7469504763736,
+   "log_odds": 0.7813543649318664,
+   "z": 8.387581251040173,
+   "doc_bh_q": 1.0869550363402558e-07
+  },
+  {
+   "term": "to address this",
+   "rank": 53,
+   "tier": 4,
+   "kind": "link",
+   "forms": [
+    "to address this"
+   ],
+   "early_df_pct": 17.32418524871355,
+   "late_df_pct": 34.5945945945946,
+   "early_ppm": 46.26972163062546,
+   "late_ppm": 105.94250290661019,
+   "log_odds": 0.8281608108864109,
+   "z": 8.360405496062151,
+   "doc_bh_q": 5.875062436551614e-12
+  },
+  {
+   "term": "necessitate",
+   "rank": 54,
+   "tier": 3,
+   "kind": "VERB",
+   "forms": [
+    "necessitate",
+    "necessitated",
+    "necessitates",
+    "necessitating"
+   ],
+   "early_df_pct": 2.2298456260720414,
+   "late_df_pct": 17.027027027027028,
+   "early_ppm": 5.6998932443524115,
+   "late_ppm": 46.29878019054944,
+   "log_odds": 2.0932813039923293,
+   "z": 8.235422631923893,
+   "doc_bh_q": 5.059601871709519e-17
+  },
+  {
+   "term": "mitigate",
+   "rank": 55,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "mitigate",
+    "mitigated",
+    "mitigates",
+    "mitigating"
+   ],
+   "early_df_pct": 22.98456260720412,
+   "late_df_pct": 36.75675675675676,
+   "early_ppm": 72.42217298706593,
+   "late_ppm": 140.80276093243563,
+   "log_odds": 0.6646818293589796,
+   "z": 8.205891035956666,
+   "doc_bh_q": 2.551967575530546e-07
+  },
+  {
+   "term": "remain",
+   "rank": 56,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "remain",
+    "remained",
+    "remaining",
+    "remains"
+   ],
+   "early_df_pct": 60.2058319039451,
+   "late_df_pct": 71.75675675675676,
+   "early_ppm": 245.0954095071537,
+   "late_ppm": 356.7729532330574,
+   "log_odds": 0.3754411967034734,
+   "z": 8.133761843022198,
+   "doc_bh_q": 3.5398216102453135e-09
+  },
+  {
+   "term": "accurately",
+   "rank": 57,
+   "tier": 2,
+   "kind": "ADV",
+   "forms": [
+    "accurately"
+   ],
+   "early_df_pct": 27.958833619210978,
+   "late_df_pct": 42.027027027027025,
+   "early_ppm": 91.86886758544475,
+   "late_ppm": 163.40745949605684,
+   "log_odds": 0.5757585662500784,
+   "z": 7.898088355319791,
+   "doc_bh_q": 4.3591715022015565e-09
+  },
+  {
+   "term": "intricate",
+   "rank": 58,
+   "tier": 1,
+   "kind": "ADJ",
+   "forms": [
+    "intricate"
+   ],
+   "early_df_pct": 1.0291595197255576,
+   "late_df_pct": 14.72972972972973,
+   "early_ppm": 2.011727027418498,
+   "late_ppm": 52.018041272911425,
+   "log_odds": 3.247930861328298,
+   "z": 7.852461172052243,
+   "doc_bh_q": 6.970431464960682e-15
+  },
+  {
+   "term": "universal",
+   "rank": 59,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "universal"
+   ],
+   "early_df_pct": 4.459691252144083,
+   "late_df_pct": 10.54054054054054,
+   "early_ppm": 21.123133787894233,
+   "late_ppm": 64.27360073511569,
+   "log_odds": 1.112362748624557,
+   "z": 7.846360211033559,
+   "doc_bh_q": 0.021120888362465593
+  },
+  {
+   "term": "explore",
+   "rank": 60,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "explore",
+    "explored",
+    "explores",
+    "exploring"
+   ],
+   "early_df_pct": 62.43567753001715,
+   "late_df_pct": 73.1081081081081,
+   "early_ppm": 346.68762439178784,
+   "late_ppm": 471.70286641195077,
+   "log_odds": 0.30795107638602914,
+   "z": 7.837255292500877,
+   "doc_bh_q": 0.0007961054160418768
+  },
+  {
+   "term": "strong",
+   "rank": 61,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "strong"
+   ],
+   "early_df_pct": 55.74614065180102,
+   "late_df_pct": 62.83783783783784,
+   "early_ppm": 301.08847843696856,
+   "late_ppm": 418.3230963099055,
+   "log_odds": 0.32886091709783916,
+   "z": 7.8299799302862585,
+   "doc_bh_q": 0.001385470097867406
+  },
+  {
+   "term": "tailor",
+   "rank": 62,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "tailor",
+    "tailored",
+    "tailoring"
+   ],
+   "early_df_pct": 8.747855917667238,
+   "late_df_pct": 21.35135135135135,
+   "early_ppm": 24.476012166925063,
+   "late_ppm": 68.08644145669035,
+   "log_odds": 1.0227197783146877,
+   "z": 7.689679823423242,
+   "doc_bh_q": 1.6451199746744048e-07
+  },
+  {
+   "term": "capable",
+   "rank": 63,
+   "tier": 4,
+   "kind": "ADJ",
+   "forms": [
+    "capable"
+   ],
+   "early_df_pct": 27.101200686106345,
+   "late_df_pct": 41.62162162162162,
+   "early_ppm": 103.93922974995574,
+   "late_ppm": 174.8459816607808,
+   "log_odds": 0.5199941993805677,
+   "z": 7.51989452094647,
+   "doc_bh_q": 1.7810500526613832e-05
+  },
+  {
+   "term": "hinder",
+   "rank": 64,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "hinder",
+    "hindered",
+    "hindering",
+    "hinders"
+   ],
+   "early_df_pct": 9.948542024013722,
+   "late_df_pct": 23.243243243243246,
+   "early_ppm": 22.12899730160348,
+   "late_ppm": 62.91187190598188,
+   "log_odds": 1.044466099576617,
+   "z": 7.485447746834557,
+   "doc_bh_q": 6.885535218250816e-11
+  },
+  {
+   "term": "furthermore",
+   "rank": 65,
+   "tier": 3,
+   "kind": "link",
+   "forms": [
+    "furthermore"
+   ],
+   "early_df_pct": 53.859348198970835,
+   "late_df_pct": 67.97297297297298,
+   "early_ppm": 247.1071365345722,
+   "late_ppm": 348.33023449242785,
+   "log_odds": 0.3433189440274571,
+   "z": 7.4250085703920155,
+   "doc_bh_q": 1.3073131074745924e-05
+  },
+  {
+   "term": "substantial",
+   "rank": 66,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "substantial"
+   ],
+   "early_df_pct": 17.495711835334475,
+   "late_df_pct": 31.756756756756754,
+   "early_ppm": 53.310766226590204,
+   "late_ppm": 107.03188596991723,
+   "log_odds": 0.6967943073143932,
+   "z": 7.4152161164151424,
+   "doc_bh_q": 2.4696650663294766e-08
+  },
+  {
+   "term": "impressive",
+   "rank": 67,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "impressive"
+   ],
+   "early_df_pct": 17.495711835334475,
+   "late_df_pct": 33.78378378378378,
+   "early_ppm": 47.610872982237794,
+   "late_ppm": 98.8615129951144,
+   "log_odds": 0.7304474378313444,
+   "z": 7.381370759703826,
+   "doc_bh_q": 3.6582094877005574e-09
+  },
+  {
+   "term": "establish",
+   "rank": 68,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "establish",
+    "established",
+    "establishes",
+    "establishing"
+   ],
+   "early_df_pct": 27.615780445969122,
+   "late_df_pct": 41.75675675675676,
+   "early_ppm": 96.22760947818483,
+   "late_ppm": 162.86276796440333,
+   "log_odds": 0.5260801073263099,
+   "z": 7.327493955872245,
+   "doc_bh_q": 1.9691494464968856e-08
+  },
+  {
+   "term": "identify",
+   "rank": 69,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "identified",
+    "identifies",
+    "identify",
+    "identifying"
+   ],
+   "early_df_pct": 37.56432246998285,
+   "late_df_pct": 48.51351351351351,
+   "early_ppm": 192.45521895636966,
+   "late_ppm": 279.69910150408396,
+   "log_odds": 0.3738161674128122,
+   "z": 7.17431128031395,
+   "doc_bh_q": 0.0001189968211443272
+  },
+  {
+   "term": "underscore",
+   "rank": 70,
+   "tier": 1,
+   "kind": "VERB",
+   "forms": [
+    "underscore",
+    "underscored",
+    "underscores",
+    "underscoring"
+   ],
+   "early_df_pct": 0.5145797598627788,
+   "late_df_pct": 17.56756756756757,
+   "early_ppm": 1.005863513709249,
+   "late_ppm": 64.00125496928894,
+   "log_odds": 4.14145837822422,
+   "z": 7.169783088524453,
+   "doc_bh_q": 9.915264089938908e-19
+  },
+  {
+   "term": "inherent",
+   "rank": 71,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "inherent"
+   ],
+   "early_df_pct": 15.951972555746142,
+   "late_df_pct": 28.91891891891892,
+   "early_ppm": 43.25213108949771,
+   "late_ppm": 90.41879425448478,
+   "log_odds": 0.7371871139913484,
+   "z": 7.107026127895611,
+   "doc_bh_q": 3.562875401133108e-08
+  },
+  {
+   "term": "despite",
+   "rank": 72,
+   "tier": 4,
+   "kind": "link",
+   "forms": [
+    "despite"
+   ],
+   "early_df_pct": 31.732418524871353,
+   "late_df_pct": 44.86486486486487,
+   "early_ppm": 87.51012569270468,
+   "late_ppm": 149.24547967306526,
+   "log_odds": 0.533718582962738,
+   "z": 7.097945938345952,
+   "doc_bh_q": 1.9691494464968856e-08
+  },
+  {
+   "term": "retain",
+   "rank": 73,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "retain",
+    "retained",
+    "retaining",
+    "retains"
+   ],
+   "early_df_pct": 17.152658662092623,
+   "late_df_pct": 28.513513513513512,
+   "early_ppm": 53.646054064493285,
+   "late_ppm": 103.49139101416934,
+   "log_odds": 0.6568994687512859,
+   "z": 6.9718032754163834,
+   "doc_bh_q": 2.096493502332761e-05
+  },
+  {
+   "term": "evaluate",
+   "rank": 74,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "evaluate",
+    "evaluated",
+    "evaluates",
+    "evaluating"
+   ],
+   "early_df_pct": 91.08061749571183,
+   "late_df_pct": 95.0,
+   "early_ppm": 980.0463501907117,
+   "late_ppm": 1157.7418505295627,
+   "log_odds": 0.16675239924135354,
+   "z": 6.940987381083877,
+   "doc_bh_q": 5.041292232665717e-06
+  },
+  {
+   "term": "significantly",
+   "rank": 75,
+   "tier": 2,
+   "kind": "ADV",
+   "forms": [
+    "significantly"
+   ],
+   "early_df_pct": 76.32933104631218,
+   "late_df_pct": 83.37837837837839,
+   "early_ppm": 465.71480684738236,
+   "late_ppm": 590.7179660782455,
+   "log_odds": 0.23781479084620294,
+   "z": 6.921315415337833,
+   "doc_bh_q": 3.1667254776934643e-06
+  },
+  {
+   "term": "excel",
+   "rank": 76,
+   "tier": 2,
+   "kind": "VERB",
+   "forms": [
+    "excel",
+    "excelled",
+    "excelling",
+    "excels"
+   ],
+   "early_df_pct": 1.3722126929674099,
+   "late_df_pct": 12.027027027027028,
+   "early_ppm": 3.3528783790308303,
+   "late_ppm": 32.40914613338461,
+   "log_odds": 2.266932758054905,
+   "z": 6.8914315263743156,
+   "doc_bh_q": 1.8731030511658605e-12
+  },
+  {
+   "term": "complete",
+   "rank": 77,
+   "tier": 2,
+   "kind": "VERB",
+   "forms": [
+    "complete",
+    "completed",
+    "completes",
+    "completing"
+   ],
+   "early_df_pct": 17.667238421955403,
+   "late_df_pct": 27.297297297297295,
+   "early_ppm": 71.08102163545361,
+   "late_ppm": 125.82374381196377,
+   "log_odds": 0.5709207108615377,
+   "z": 6.883683595775376,
+   "doc_bh_q": 0.0001081145216903607
+  },
+  {
+   "term": "comprehensively",
+   "rank": 78,
+   "tier": 2,
+   "kind": "ADV",
+   "forms": [
+    "comprehensively"
+   ],
+   "early_df_pct": 4.288164665523156,
+   "late_df_pct": 15.675675675675677,
+   "early_ppm": 10.729210812898657,
+   "late_ppm": 40.85186487401421,
+   "log_odds": 1.3364016373453556,
+   "z": 6.865658794036337,
+   "doc_bh_q": 3.9663575137451705e-09
+  },
+  {
+   "term": "attribute",
+   "rank": 79,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "attribute",
+    "attributed",
+    "attributes",
+    "attributing"
+   ],
+   "early_df_pct": 15.951972555746142,
+   "late_df_pct": 30.405405405405407,
+   "early_ppm": 55.3224932540087,
+   "late_ppm": 103.21904524834257,
+   "log_odds": 0.6235046983299792,
+   "z": 6.686380394629106,
+   "doc_bh_q": 3.1570989539930938e-06
+  },
+  {
+   "term": "rich",
+   "rank": 80,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "rich"
+   ],
+   "early_df_pct": 34.133790737564325,
+   "late_df_pct": 46.21621621621622,
+   "early_ppm": 167.9792067894446,
+   "late_ppm": 243.74946041495144,
+   "log_odds": 0.3722550342019382,
+   "z": 6.672749569098903,
+   "doc_bh_q": 0.00774568901509904
+  },
+  {
+   "term": "as shown",
+   "rank": 81,
+   "tier": 4,
+   "kind": "link",
+   "forms": [
+    "as shown"
+   ],
+   "early_df_pct": 51.6295025728988,
+   "late_df_pct": 62.43243243243243,
+   "early_ppm": 278.2889054595589,
+   "late_ppm": 372.84135341683634,
+   "log_odds": 0.2924939347599471,
+   "z": 6.649953859713352,
+   "doc_bh_q": 0.0007539656791501147
+  },
+  {
+   "term": "conversely",
+   "rank": 82,
+   "tier": 4,
+   "kind": "link",
+   "forms": [
+    "conversely"
+   ],
+   "early_df_pct": 4.974271012006861,
+   "late_df_pct": 14.054054054054054,
+   "early_ppm": 11.399786488704823,
+   "late_ppm": 39.4901360448804,
+   "log_odds": 1.2419402495435996,
+   "z": 6.5199582414530965,
+   "doc_bh_q": 1.5270765459667664e-08
+  },
+  {
+   "term": "design",
+   "rank": 83,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "design",
+    "designed",
+    "designing",
+    "designs"
+   ],
+   "early_df_pct": 78.21612349914237,
+   "late_df_pct": 83.78378378378379,
+   "early_ppm": 559.5954014602456,
+   "late_ppm": 685.4942925859584,
+   "log_odds": 0.2029880491620384,
+   "z": 6.431488257444144,
+   "doc_bh_q": 0.003600014487426167
+  },
+  {
+   "term": "expand",
+   "rank": 84,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "expand",
+    "expanded",
+    "expanding",
+    "expands"
+   ],
+   "early_df_pct": 19.554030874785592,
+   "late_df_pct": 31.891891891891895,
+   "early_ppm": 61.022386498361115,
+   "late_ppm": 108.12126903322428,
+   "log_odds": 0.571863636420213,
+   "z": 6.389551033316286,
+   "doc_bh_q": 5.283793729857419e-05
+  },
+  {
+   "term": "fail",
+   "rank": 85,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "fail",
+    "failed",
+    "failing",
+    "fails"
+   ],
+   "early_df_pct": 46.14065180102916,
+   "late_df_pct": 56.89189189189189,
+   "early_ppm": 201.843278417656,
+   "late_ppm": 279.1544099724304,
+   "log_odds": 0.32424614248256844,
+   "z": 6.315619489617075,
+   "doc_bh_q": 0.0001084106607919998
+  },
+  {
+   "term": "challenge",
+   "rank": 86,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "challenge",
+    "challenged",
+    "challenges",
+    "challenging"
+   ],
+   "early_df_pct": 45.45454545454545,
+   "late_df_pct": 54.59459459459459,
+   "early_ppm": 166.63805543783226,
+   "late_ppm": 236.3961247376289,
+   "log_odds": 0.34964101969552,
+   "z": 6.2168415589974835,
+   "doc_bh_q": 0.00026260330521457804
+  },
+  {
+   "term": "initially",
+   "rank": 87,
+   "tier": 4,
+   "kind": "ADV",
+   "forms": [
+    "initially"
+   ],
+   "early_df_pct": 14.922813036020582,
+   "late_df_pct": 27.56756756756757,
+   "early_ppm": 41.91097973788538,
+   "late_ppm": 80.88669245054814,
+   "log_odds": 0.6573093119478113,
+   "z": 6.166491606679805,
+   "doc_bh_q": 1.0542469102358792e-08
+  },
+  {
+   "term": "pivotal",
+   "rank": 88,
+   "tier": 1,
+   "kind": "ADJ",
+   "forms": [
+    "pivotal"
+   ],
+   "early_df_pct": 0.6861063464837049,
+   "late_df_pct": 8.378378378378379,
+   "early_ppm": 2.6823027032246642,
+   "late_ppm": 25.872847753542334,
+   "log_odds": 2.2648259046537316,
+   "z": 6.157646576301623,
+   "doc_bh_q": 2.4989561454800667e-06
+  },
+  {
+   "term": "construct",
+   "rank": 89,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "construct",
+    "constructed",
+    "constructing",
+    "constructs"
+   ],
+   "early_df_pct": 47.85591766723842,
+   "late_df_pct": 55.270270270270274,
+   "early_ppm": 256.15990815795544,
+   "late_ppm": 339.8875157517982,
+   "log_odds": 0.28280601317296306,
+   "z": 6.157464410141003,
+   "doc_bh_q": 0.0024043923700783746
+  },
+  {
+   "term": "advance",
+   "rank": 90,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "advance",
+    "advanced",
+    "advances",
+    "advancing"
+   ],
+   "early_df_pct": 12.34991423670669,
+   "late_df_pct": 21.08108108108108,
+   "early_ppm": 32.52292027659905,
+   "late_ppm": 67.8140956908636,
+   "log_odds": 0.7345956246730019,
+   "z": 6.138926337100237,
+   "doc_bh_q": 1.732254504077016e-05
+  },
+  {
+   "term": "illustrate",
+   "rank": 91,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "illustrate",
+    "illustrated",
+    "illustrates",
+    "illustrating"
+   ],
+   "early_df_pct": 59.00514579759862,
+   "late_df_pct": 68.51351351351352,
+   "early_ppm": 291.7004189756822,
+   "late_ppm": 379.6499975625054,
+   "log_odds": 0.26352634365167393,
+   "z": 6.100276135156938,
+   "doc_bh_q": 0.0002498394069508625
+  },
+  {
+   "term": "valuable",
+   "rank": 92,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "valuable"
+   ],
+   "early_df_pct": 10.291595197255575,
+   "late_df_pct": 18.243243243243242,
+   "early_ppm": 25.817163518537395,
+   "late_ppm": 58.00964812110018,
+   "log_odds": 0.8093030645160262,
+   "z": 6.087648418981774,
+   "doc_bh_q": 1.0419810619507147e-05
+  },
+  {
+   "term": "validate",
+   "rank": 93,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "validate",
+    "validated",
+    "validates",
+    "validating"
+   ],
+   "early_df_pct": 36.706689536878216,
+   "late_df_pct": 47.2972972972973,
+   "early_ppm": 162.61460138299526,
+   "late_ppm": 229.85982635778663,
+   "log_odds": 0.3460416729256348,
+   "z": 6.074122667149679,
+   "doc_bh_q": 0.003542636777909664
+  },
+  {
+   "term": "numerous",
+   "rank": 94,
+   "tier": 4,
+   "kind": "ADJ",
+   "forms": [
+    "numerous"
+   ],
+   "early_df_pct": 13.550600343053173,
+   "late_df_pct": 25.675675675675674,
+   "early_ppm": 38.22281352095147,
+   "late_ppm": 74.89508560235939,
+   "log_odds": 0.6724548184523318,
+   "z": 6.038087790875706,
+   "doc_bh_q": 7.626107427817294e-06
+  },
+  {
+   "term": "build",
+   "rank": 95,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "build",
+    "building",
+    "builds",
+    "built"
+   ],
+   "early_df_pct": 65.69468267581475,
+   "late_df_pct": 72.97297297297297,
+   "early_ppm": 393.9632095361226,
+   "late_ppm": 493.7628734439184,
+   "log_odds": 0.22582613528841122,
+   "z": 6.030776594059227,
+   "doc_bh_q": 0.0013824256052433973
+  },
+  {
+   "term": "unify",
+   "rank": 96,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "unified",
+    "unifies",
+    "unify",
+    "unifying"
+   ],
+   "early_df_pct": 10.634648370497427,
+   "late_df_pct": 16.08108108108108,
+   "early_ppm": 35.540510817726805,
+   "late_ppm": 70.80989911495797,
+   "log_odds": 0.689116149245482,
+   "z": 5.981153397520941,
+   "doc_bh_q": 0.002549392977307602
+  },
+  {
+   "term": "encounter",
+   "rank": 97,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "encounter",
+    "encountered",
+    "encountering",
+    "encounters"
+   ],
+   "early_df_pct": 13.550600343053173,
+   "late_df_pct": 22.2972972972973,
+   "early_ppm": 35.205222979823716,
+   "late_ppm": 69.44817028582416,
+   "log_odds": 0.6791800355961506,
+   "z": 5.858564193292262,
+   "doc_bh_q": 0.00013243908861445804
+  },
+  {
+   "term": "delve",
+   "rank": 98,
+   "tier": 1,
+   "kind": "VERB",
+   "forms": [
+    "delve",
+    "delved",
+    "delves",
+    "delving"
+   ],
+   "early_df_pct": 1.7152658662092626,
+   "late_df_pct": 9.324324324324325,
+   "early_ppm": 3.6881662169339133,
+   "late_ppm": 23.69408162692824,
+   "log_odds": 1.859004203338479,
+   "z": 5.812817267873124,
+   "doc_bh_q": 2.251410642098215e-08
+  },
+  {
+   "term": "building on",
+   "rank": 99,
+   "tier": 4,
+   "kind": "link",
+   "forms": [
+    "building on"
+   ],
+   "early_df_pct": 2.2298456260720414,
+   "late_df_pct": 10.0,
+   "early_ppm": 4.694029730643162,
+   "late_ppm": 24.783464690235288,
+   "log_odds": 1.6630106540914937,
+   "z": 5.795663062718912,
+   "doc_bh_q": 4.5214745002706224e-08
+  },
+  {
+   "term": "convert",
+   "rank": 100,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "convert",
+    "converted",
+    "converting",
+    "converts"
+   ],
+   "early_df_pct": 25.728987993138936,
+   "late_df_pct": 37.972972972972975,
+   "early_ppm": 91.19829190963858,
+   "late_ppm": 139.98572363495535,
+   "log_odds": 0.4284114572329507,
+   "z": 5.714717726437516,
+   "doc_bh_q": 0.0003029269843744457
+  },
+  {
+   "term": "predominantly",
+   "rank": 101,
+   "tier": 3,
+   "kind": "ADV",
+   "forms": [
+    "predominantly"
+   ],
+   "early_df_pct": 3.0874785591766725,
+   "late_df_pct": 11.891891891891893,
+   "early_ppm": 7.71162027177091,
+   "late_ppm": 28.596305411809947,
+   "log_odds": 1.309977660783387,
+   "z": 5.69212114614757,
+   "doc_bh_q": 3.6582094877005574e-09
+  },
+  {
+   "term": "exceptional",
+   "rank": 102,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "exceptional"
+   ],
+   "early_df_pct": 1.0291595197255576,
+   "late_df_pct": 9.054054054054054,
+   "early_ppm": 2.6823027032246642,
+   "late_ppm": 21.787661266140912,
+   "log_odds": 2.093255349195829,
+   "z": 5.6493961433040045,
+   "doc_bh_q": 5.650128229211813e-11
+  },
+  {
+   "term": "to achieve this",
+   "rank": 103,
+   "tier": 4,
+   "kind": "link",
+   "forms": [
+    "to achieve this"
+   ],
+   "early_df_pct": 7.032590051457976,
+   "late_df_pct": 14.594594594594595,
+   "early_ppm": 13.746801354026404,
+   "late_ppm": 37.311369918266315,
+   "log_odds": 0.9981201509820163,
+   "z": 5.608466546882616,
+   "doc_bh_q": 2.5786662254544977e-07
+  },
+  {
+   "term": "innovative",
+   "rank": 104,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "innovative"
+   ],
+   "early_df_pct": 1.3722126929674099,
+   "late_df_pct": 8.243243243243244,
+   "early_ppm": 3.6881662169339133,
+   "late_ppm": 22.060007031967675,
+   "log_odds": 1.7876269401641078,
+   "z": 5.566314218340709,
+   "doc_bh_q": 2.270923734819421e-06
+  },
+  {
+   "term": "inherently",
+   "rank": 105,
+   "tier": 2,
+   "kind": "ADV",
+   "forms": [
+    "inherently"
+   ],
+   "early_df_pct": 12.34991423670669,
+   "late_df_pct": 21.486486486486488,
+   "early_ppm": 30.511193249180558,
+   "late_ppm": 60.460760013541034,
+   "log_odds": 0.6836884279789253,
+   "z": 5.493844383700533,
+   "doc_bh_q": 4.711537191930616e-06
+  },
+  {
+   "term": "meticulously",
+   "rank": 106,
+   "tier": 1,
+   "kind": "ADV",
+   "forms": [
+    "meticulously"
+   ],
+   "early_df_pct": 0.17152658662092624,
+   "late_df_pct": 7.567567567567568,
+   "early_ppm": 1.005863513709249,
+   "late_ppm": 23.69408162692824,
+   "log_odds": 3.1550976690380654,
+   "z": 5.38471003969418,
+   "doc_bh_q": 6.062495926749185e-09
+  },
+  {
+   "term": "emphasize",
+   "rank": 107,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "emphasize",
+    "emphasized",
+    "emphasizes",
+    "emphasizing"
+   ],
+   "early_df_pct": 14.065180102915953,
+   "late_df_pct": 25.135135135135133,
+   "early_ppm": 45.26385811691621,
+   "late_ppm": 78.43558055810729,
+   "log_odds": 0.5496145046672734,
+   "z": 5.2703095402398,
+   "doc_bh_q": 3.783449498721536e-05
+  },
+  {
+   "term": "limited",
+   "rank": 108,
+   "tier": 4,
+   "kind": "ADJ",
+   "forms": [
+    "limited"
+   ],
+   "early_df_pct": 51.97255574614065,
+   "late_df_pct": 57.027027027027025,
+   "early_ppm": 194.80223382169123,
+   "late_ppm": 256.82205717463603,
+   "log_odds": 0.2763722163843756,
+   "z": 5.241057099059088,
+   "doc_bh_q": 0.0011623545983489628
+  },
+  {
+   "term": "unlock",
+   "rank": 109,
+   "tier": 1,
+   "kind": "VERB",
+   "forms": [
+    "unlock",
+    "unlocked",
+    "unlocking",
+    "unlocks"
+   ],
+   "early_df_pct": 1.7152658662092626,
+   "late_df_pct": 8.108108108108109,
+   "early_ppm": 5.0293175685462455,
+   "late_ppm": 21.787661266140912,
+   "log_odds": 1.4653622499722019,
+   "z": 5.210205268838861,
+   "doc_bh_q": 5.76741475126071e-07
+  },
+  {
+   "term": "empower",
+   "rank": 110,
+   "tier": 1,
+   "kind": "VERB",
+   "forms": [
+    "empower",
+    "empowered",
+    "empowering",
+    "empowers"
+   ],
+   "early_df_pct": 2.5728987993138936,
+   "late_df_pct": 8.108108108108109,
+   "early_ppm": 5.3646054064493285,
+   "late_ppm": 22.060007031967675,
+   "log_odds": 1.4132886565899572,
+   "z": 5.167969657840577,
+   "doc_bh_q": 1.2665194708390173e-05
+  },
+  {
+   "term": "promising",
+   "rank": 111,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "promising"
+   ],
+   "early_df_pct": 27.787307032590054,
+   "late_df_pct": 38.78378378378378,
+   "early_ppm": 79.1279297451276,
+   "late_ppm": 119.83213696377501,
+   "log_odds": 0.41492995921491627,
+   "z": 5.143540575574923,
+   "doc_bh_q": 9.558074405474531e-05
+  },
+  {
+   "term": "consistently",
+   "rank": 112,
+   "tier": 2,
+   "kind": "ADV",
+   "forms": [
+    "consistently"
+   ],
+   "early_df_pct": 33.104631217838765,
+   "late_df_pct": 42.83783783783784,
+   "early_ppm": 112.99200137333898,
+   "late_ppm": 160.41165607196245,
+   "log_odds": 0.3503599561526869,
+   "z": 5.130471732877741,
+   "doc_bh_q": 0.004561323725415087
+  },
+  {
+   "term": "handle",
+   "rank": 113,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "handle",
+    "handled",
+    "handles",
+    "handling"
+   ],
+   "early_df_pct": 47.85591766723842,
+   "late_df_pct": 58.648648648648646,
+   "early_ppm": 241.0719554523167,
+   "late_ppm": 306.66133232093335,
+   "log_odds": 0.24063765747975552,
+   "z": 5.041630288633491,
+   "doc_bh_q": 0.0037212183826788006
+  },
+  {
+   "term": "systematically",
+   "rank": 114,
+   "tier": 2,
+   "kind": "ADV",
+   "forms": [
+    "systematically"
+   ],
+   "early_df_pct": 6.003430531732419,
+   "late_df_pct": 11.081081081081082,
+   "early_ppm": 16.76439189515415,
+   "late_ppm": 38.400752981573355,
+   "log_odds": 0.8285331945640717,
+   "z": 5.034908979355759,
+   "doc_bh_q": 0.0014840449847626312
+  },
+  {
+   "term": "equip",
+   "rank": 115,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "equip",
+    "equipped",
+    "equipping",
+    "equips"
+   ],
+   "early_df_pct": 23.156089193825043,
+   "late_df_pct": 32.2972972972973,
+   "early_ppm": 75.1044756902906,
+   "late_ppm": 113.84053011558626,
+   "log_odds": 0.4158201200564502,
+   "z": 5.022599653413543,
+   "doc_bh_q": 0.00036674537298319264
+  },
+  {
+   "term": "accommodate",
+   "rank": 116,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "accommodate",
+    "accommodated",
+    "accommodates",
+    "accommodating"
+   ],
+   "early_df_pct": 5.317324185248713,
+   "late_df_pct": 12.432432432432433,
+   "early_ppm": 12.740937840317155,
+   "late_ppm": 32.40914613338461,
+   "log_odds": 0.9332792028873556,
+   "z": 5.010025944980465,
+   "doc_bh_q": 0.00038600984153754645
+  },
+  {
+   "term": "however",
+   "rank": 117,
+   "tier": 4,
+   "kind": "link",
+   "forms": [
+    "however"
+   ],
+   "early_df_pct": 96.56946826758147,
+   "late_df_pct": 98.1081081081081,
+   "early_ppm": 1081.973852913249,
+   "late_ppm": 1214.1174240557023,
+   "log_odds": 0.11532677677674563,
+   "z": 4.990527219543245,
+   "doc_bh_q": 0.0004622693269943772
+  },
+  {
+   "term": "seamlessly",
+   "rank": 118,
+   "tier": 1,
+   "kind": "ADV",
+   "forms": [
+    "seamlessly"
+   ],
+   "early_df_pct": 6.174957118353345,
+   "late_df_pct": 13.783783783783784,
+   "early_ppm": 17.099679733057236,
+   "late_ppm": 38.400752981573355,
+   "log_odds": 0.8087396318796056,
+   "z": 4.950567822856508,
+   "doc_bh_q": 0.00018666873596169376
+  },
+  {
+   "term": "emerge",
+   "rank": 119,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "emerge",
+    "emerged",
+    "emerges",
+    "emerging"
+   ],
+   "early_df_pct": 21.955403087478558,
+   "late_df_pct": 32.7027027027027,
+   "early_ppm": 64.37526487739194,
+   "late_ppm": 99.67855029259468,
+   "log_odds": 0.43711150557597556,
+   "z": 4.90620481765134,
+   "doc_bh_q": 0.0004638839267334602
+  },
+  {
+   "term": "exemplify",
+   "rank": 120,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "exemplified",
+    "exemplifies",
+    "exemplify",
+    "exemplifying"
+   ],
+   "early_df_pct": 1.5437392795883362,
+   "late_df_pct": 6.891891891891892,
+   "early_ppm": 3.3528783790308303,
+   "late_ppm": 17.43012901291273,
+   "log_odds": 1.6475140330522091,
+   "z": 4.847507759309671,
+   "doc_bh_q": 2.3992920415478053e-06
+  },
+  {
+   "term": "for instance",
+   "rank": 121,
+   "tier": 4,
+   "kind": "link",
+   "forms": [
+    "for instance"
+   ],
+   "early_df_pct": 27.4442538593482,
+   "late_df_pct": 40.945945945945944,
+   "early_ppm": 105.95095677737424,
+   "late_ppm": 148.9731339072385,
+   "log_odds": 0.3407222398416465,
+   "z": 4.822893332340836,
+   "doc_bh_q": 0.0022868426070026975
+  },
+  {
+   "term": "in contrast",
+   "rank": 122,
+   "tier": 4,
+   "kind": "link",
+   "forms": [
+    "in contrast"
+   ],
+   "early_df_pct": 59.69125214408233,
+   "late_df_pct": 69.45945945945947,
+   "early_ppm": 262.19508924021096,
+   "late_ppm": 327.08726475794043,
+   "log_odds": 0.2211330320067848,
+   "z": 4.813251049803803,
+   "doc_bh_q": 0.007568718747669188
+  },
+  {
+   "term": "nuanced",
+   "rank": 123,
+   "tier": 4,
+   "kind": "ADJ",
+   "forms": [
+    "nuanced"
+   ],
+   "early_df_pct": 0.6861063464837049,
+   "late_df_pct": 6.351351351351352,
+   "early_ppm": 1.3411513516123321,
+   "late_ppm": 16.068400183778923,
+   "log_odds": 2.4811827037025633,
+   "z": 4.807632273957453,
+   "doc_bh_q": 1.5358427114364203e-07
+  },
+  {
+   "term": "unique",
+   "rank": 124,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "unique"
+   ],
+   "early_df_pct": 24.871355060034304,
+   "late_df_pct": 30.54054054054054,
+   "early_ppm": 84.15724731367385,
+   "late_ppm": 122.0109030903891,
+   "log_odds": 0.3713400372136846,
+   "z": 4.710701912839014,
+   "doc_bh_q": 0.029298528665949095
+  },
+  {
+   "term": "critical",
+   "rank": 125,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "critical"
+   ],
+   "early_df_pct": 34.99142367066895,
+   "late_df_pct": 44.86486486486487,
+   "early_ppm": 124.05650002414072,
+   "late_ppm": 168.03733751511177,
+   "log_odds": 0.3033954804757837,
+   "z": 4.614960457769337,
+   "doc_bh_q": 0.0010199611365060088
+  },
+  {
+   "term": "harness",
+   "rank": 126,
+   "tier": 3,
+   "kind": "VERB",
+   "forms": [
+    "harness",
+    "harnessed",
+    "harnesses",
+    "harnessing"
+   ],
+   "early_df_pct": 2.7444253859348198,
+   "late_df_pct": 7.972972972972974,
+   "early_ppm": 6.705756758061661,
+   "late_ppm": 21.24296973448739,
+   "log_odds": 1.152586994664487,
+   "z": 4.600015011987316,
+   "doc_bh_q": 0.000501409152783632
+  },
+  {
+   "term": "pave",
+   "rank": 127,
+   "tier": 1,
+   "kind": "VERB",
+   "forms": [
+    "pave",
+    "paved",
+    "paves",
+    "paving"
+   ],
+   "early_df_pct": 3.0874785591766725,
+   "late_df_pct": 9.18918918918919,
+   "early_ppm": 6.705756758061661,
+   "late_ppm": 21.24296973448739,
+   "log_odds": 1.152586994664487,
+   "z": 4.600015011987316,
+   "doc_bh_q": 2.1843183116364297e-05
+  },
+  {
+   "term": "result",
+   "rank": 128,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "result",
+    "resulted",
+    "resulting",
+    "results"
+   ],
+   "early_df_pct": 77.87307032590051,
+   "late_df_pct": 84.32432432432432,
+   "early_ppm": 518.6902852360695,
+   "late_ppm": 603.2458713062765,
+   "log_odds": 0.15105521613284978,
+   "z": 4.559611761175488,
+   "doc_bh_q": 0.013598821401110647
+  },
+  {
+   "term": "rigorous",
+   "rank": 129,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "rigorous"
+   ],
+   "early_df_pct": 3.9451114922813035,
+   "late_df_pct": 8.64864864864865,
+   "early_ppm": 8.717483785480159,
+   "late_ppm": 23.69408162692824,
+   "log_odds": 0.999512777892166,
+   "z": 4.473164403287913,
+   "doc_bh_q": 0.0009612882645276685
+  },
+  {
+   "term": "rely",
+   "rank": 130,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "relied",
+    "relies",
+    "rely",
+    "relying"
+   ],
+   "early_df_pct": 63.293310463121784,
+   "late_df_pct": 69.32432432432432,
+   "early_ppm": 284.6593743797175,
+   "late_ppm": 346.15146836581374,
+   "log_odds": 0.19558299399602763,
+   "z": 4.41326935841148,
+   "doc_bh_q": 0.009374575232274276
+  },
+  {
+   "term": "deliver",
+   "rank": 131,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "deliver",
+    "delivered",
+    "delivering",
+    "delivers"
+   ],
+   "early_df_pct": 7.547169811320755,
+   "late_df_pct": 15.135135135135137,
+   "early_ppm": 25.817163518537395,
+   "late_ppm": 46.84347172220296,
+   "log_odds": 0.5955872196499978,
+   "z": 4.344531388635129,
+   "doc_bh_q": 0.011884169077781738
+  },
+  {
+   "term": "overall",
+   "rank": 132,
+   "tier": 4,
+   "kind": "ADJ",
+   "forms": [
+    "overall"
+   ],
+   "early_df_pct": 53.34476843910806,
+   "late_df_pct": 57.432432432432435,
+   "early_ppm": 215.2547919337793,
+   "late_ppm": 268.26057933936,
+   "log_odds": 0.2201197207223391,
+   "z": 4.340324011315908,
+   "doc_bh_q": 0.010778760594707927
+  },
+  {
+   "term": "select",
+   "rank": 133,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "select",
+    "selected",
+    "selecting",
+    "selects"
+   ],
+   "early_df_pct": 59.86277873070326,
+   "late_df_pct": 68.91891891891892,
+   "early_ppm": 393.2926338603164,
+   "late_ppm": 461.081381544707,
+   "log_odds": 0.1590385679202857,
+   "z": 4.187082876756707,
+   "doc_bh_q": 0.01449476448036106
+  },
+  {
+   "term": "merely",
+   "rank": 134,
+   "tier": 4,
+   "kind": "ADV",
+   "forms": [
+    "merely"
+   ],
+   "early_df_pct": 6.86106346483705,
+   "late_df_pct": 11.351351351351353,
+   "early_ppm": 16.76439189515415,
+   "late_ppm": 33.77087496251841,
+   "log_odds": 0.7001086851803144,
+   "z": 4.180045589577332,
+   "doc_bh_q": 0.008978628855863919
+  },
+  {
+   "term": "compromise",
+   "rank": 135,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "compromise",
+    "compromised",
+    "compromises",
+    "compromising"
+   ],
+   "early_df_pct": 6.174957118353345,
+   "late_df_pct": 10.81081081081081,
+   "early_ppm": 17.434967570960318,
+   "late_ppm": 32.95383766503813,
+   "log_odds": 0.6364225154495351,
+   "z": 3.8389020928311495,
+   "doc_bh_q": 0.017198556892083296
+  },
+  {
+   "term": "inferior",
+   "rank": 136,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "inferior"
+   ],
+   "early_df_pct": 8.404802744425385,
+   "late_df_pct": 12.297297297297298,
+   "early_ppm": 21.7937094637004,
+   "late_ppm": 38.67309874740012,
+   "log_odds": 0.5733426147278013,
+   "z": 3.829272874919864,
+   "doc_bh_q": 0.011776795054110918
+  },
+  {
+   "term": "pioneer",
+   "rank": 137,
+   "tier": 2,
+   "kind": "VERB",
+   "forms": [
+    "pioneer",
+    "pioneered",
+    "pioneering",
+    "pioneers"
+   ],
+   "early_df_pct": 7.547169811320755,
+   "late_df_pct": 13.108108108108107,
+   "early_ppm": 17.099679733057236,
+   "late_ppm": 32.40914613338461,
+   "log_odds": 0.6391721813596831,
+   "z": 3.819815120332611,
+   "doc_bh_q": 0.008790913122273808
+  },
+  {
+   "term": "given that",
+   "rank": 138,
+   "tier": 4,
+   "kind": "link",
+   "forms": [
+    "given that"
+   ],
+   "early_df_pct": 6.003430531732419,
+   "late_df_pct": 11.351351351351353,
+   "early_ppm": 12.740937840317155,
+   "late_ppm": 26.145193519369094,
+   "log_odds": 0.7186001905595081,
+   "z": 3.7502310998145103,
+   "doc_bh_q": 0.0012546507735528487
+  },
+  {
+   "term": "acknowledge",
+   "rank": 139,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "acknowledge",
+    "acknowledged",
+    "acknowledging"
+   ],
+   "early_df_pct": 2.0583190394511153,
+   "late_df_pct": 5.9459459459459465,
+   "early_ppm": 4.358741892740079,
+   "late_ppm": 13.889634057164832,
+   "log_odds": 1.1584765083023427,
+   "z": 3.729849923959458,
+   "doc_bh_q": 0.000573042215449193
+  },
+  {
+   "term": "prioritize",
+   "rank": 140,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "prioritize",
+    "prioritized",
+    "prioritizes",
+    "prioritizing"
+   ],
+   "early_df_pct": 5.317324185248713,
+   "late_df_pct": 11.621621621621623,
+   "early_ppm": 18.105543246766484,
+   "late_ppm": 33.22618343086489,
+   "log_odds": 0.6069244340591524,
+   "z": 3.7140135312789377,
+   "doc_bh_q": 0.0010395189099428408
+  },
+  {
+   "term": "essential",
+   "rank": 141,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "essential"
+   ],
+   "early_df_pct": 30.7032590051458,
+   "late_df_pct": 38.91891891891892,
+   "early_ppm": 97.90404866770025,
+   "late_ppm": 127.7301641727511,
+   "log_odds": 0.26587692742473834,
+   "z": 3.567294257432689,
+   "doc_bh_q": 0.012084532546818781
+  },
+  {
+   "term": "intuitive",
+   "rank": 142,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "intuitive"
+   ],
+   "early_df_pct": 14.236706689536879,
+   "late_df_pct": 18.10810810810811,
+   "early_ppm": 39.5639648725638,
+   "late_ppm": 59.37137695023399,
+   "log_odds": 0.4057797231285196,
+   "z": 3.5511417152898375,
+   "doc_bh_q": 0.023517269221027003
+  },
+  {
+   "term": "powerful",
+   "rank": 143,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "powerful"
+   ],
+   "early_df_pct": 28.987993138936535,
+   "late_df_pct": 35.0,
+   "early_ppm": 98.9099121814095,
+   "late_ppm": 127.18547264109758,
+   "log_odds": 0.2513851534929046,
+   "z": 3.380678680221384,
+   "doc_bh_q": 0.03241946488154228
+  },
+  {
+   "term": "to evaluate",
+   "rank": 144,
+   "tier": 4,
+   "kind": "link",
+   "forms": [
+    "to evaluate"
+   ],
+   "early_df_pct": 19.725557461406517,
+   "late_df_pct": 26.216216216216214,
+   "early_ppm": 50.96375136126862,
+   "late_ppm": 71.89928217826501,
+   "log_odds": 0.344060873018428,
+   "z": 3.37977602668651,
+   "doc_bh_q": 0.01604167057851486
+  },
+  {
+   "term": "closely",
+   "rank": 145,
+   "tier": 4,
+   "kind": "ADV",
+   "forms": [
+    "closely"
+   ],
+   "early_df_pct": 22.98456260720412,
+   "late_df_pct": 28.91891891891892,
+   "early_ppm": 61.69296217416728,
+   "late_ppm": 84.15484164046927,
+   "log_odds": 0.3104109788995757,
+   "z": 3.3340803293357952,
+   "doc_bh_q": 0.003213356558640789
+  },
+  {
+   "term": "increasingly",
+   "rank": 146,
+   "tier": 4,
+   "kind": "ADV",
+   "forms": [
+    "increasingly"
+   ],
+   "early_df_pct": 11.49228130360206,
+   "late_df_pct": 16.89189189189189,
+   "early_ppm": 26.48773919434356,
+   "late_ppm": 41.94124793732126,
+   "log_odds": 0.4594499511027461,
+   "z": 3.3205854706010416,
+   "doc_bh_q": 0.03678508957857995
+  },
+  {
+   "term": "considerable",
+   "rank": 147,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "considerable"
+   ],
+   "early_df_pct": 13.379073756432247,
+   "late_df_pct": 17.972972972972972,
+   "early_ppm": 32.85820811450214,
+   "late_ppm": 48.74989208299029,
+   "log_odds": 0.3943877175895807,
+   "z": 3.13906742673677,
+   "doc_bh_q": 0.02708033532429947
+  },
+  {
+   "term": "despite this",
+   "rank": 148,
+   "tier": 4,
+   "kind": "link",
+   "forms": [
+    "despite this"
+   ],
+   "early_df_pct": 1.7152658662092626,
+   "late_df_pct": 4.45945945945946,
+   "early_ppm": 3.6881662169339133,
+   "late_ppm": 9.804447569763411,
+   "log_odds": 0.9773253247597129,
+   "z": 2.8376301324639885,
+   "doc_bh_q": 0.0037212183826788006
+  },
+  {
+   "term": "exceed",
+   "rank": 149,
+   "tier": 2,
+   "kind": "VERB",
+   "forms": [
+    "exceed",
+    "exceeded",
+    "exceeding",
+    "exceeds"
+   ],
+   "early_df_pct": 18.524871355060036,
+   "late_df_pct": 26.216216216216214,
+   "early_ppm": 57.3342202814272,
+   "late_ppm": 75.43977713401291,
+   "log_odds": 0.2743672678204394,
+   "z": 2.8216575541535844,
+   "doc_bh_q": 0.005345637703364087
+  },
+  {
+   "term": "complement",
+   "rank": 150,
+   "tier": 4,
+   "kind": "VERB",
+   "forms": [
+    "complement",
+    "complemented",
+    "complementing",
+    "complements"
+   ],
+   "early_df_pct": 7.032590051457976,
+   "late_df_pct": 10.81081081081081,
+   "early_ppm": 20.117270274184982,
+   "late_ppm": 31.0474173042508,
+   "log_odds": 0.4338038533165882,
+   "z": 2.7203589943998687,
+   "doc_bh_q": 0.02482191748398589
+  },
+  {
+   "term": "foster",
+   "rank": 151,
+   "tier": 1,
+   "kind": "VERB",
+   "forms": [
+    "foster",
+    "fostered",
+    "fostering",
+    "fosters"
+   ],
+   "early_df_pct": 2.401372212692967,
+   "late_df_pct": 5.135135135135135,
+   "early_ppm": 6.0351810822554945,
+   "late_ppm": 12.527905228031024,
+   "log_odds": 0.7300944702847758,
+   "z": 2.626643479600223,
+   "doc_bh_q": 0.015993277132254458
+  },
+  {
+   "term": "inadequate",
+   "rank": 152,
+   "tier": 2,
+   "kind": "ADJ",
+   "forms": [
+    "inadequate"
+   ],
+   "early_df_pct": 2.5728987993138936,
+   "late_df_pct": 5.27027027027027,
+   "early_ppm": 5.0293175685462455,
+   "late_ppm": 10.621484867243694,
+   "log_odds": 0.7473271547026705,
+   "z": 2.460311441825633,
+   "doc_bh_q": 0.018542968520766676
+  },
+  {
+   "term": "existing",
+   "rank": 153,
+   "tier": 4,
+   "kind": "ADJ",
+   "forms": [
+    "existing"
+   ],
+   "early_df_pct": 5.660377358490567,
+   "late_df_pct": 8.783783783783784,
+   "early_ppm": 11.399786488704823,
+   "late_ppm": 19.0642036078733,
+   "log_odds": 0.5140509195010683,
+   "z": 2.4595823304301057,
+   "doc_bh_q": 0.023692086101844152
+  },
+  {
+   "term": "revolutionize",
+   "rank": 154,
+   "tier": 1,
+   "kind": "VERB",
+   "forms": [
+    "revolutionize",
+    "revolutionized",
+    "revolutionizing"
+   ],
+   "early_df_pct": 2.0583190394511153,
+   "late_df_pct": 4.054054054054054,
+   "early_ppm": 4.358741892740079,
+   "late_ppm": 9.53210180393665,
+   "log_odds": 0.782197599466004,
+   "z": 2.4088100171708464,
+   "doc_bh_q": 0.024977959463057486
+  }
+ ],
+ "apply_early_documents": 534
+}
